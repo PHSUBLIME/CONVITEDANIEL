@@ -317,7 +317,7 @@ html, body {
   font-weight: 700;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  white-space: nowrap; /* Impede a quebra de linha feia */
+  white-space: nowrap;
   text-align: center;
   display: inline-flex;
   align-items: center;
@@ -630,7 +630,7 @@ function confirmarPresencaWhatsapp(e) {
   const festa = String.fromCodePoint(0x1F389);
   const brilho = String.fromCodePoint(0x2728);
 
-  const mensagem = "Olá! Vi o convite digital e gostaria de saber mais!;
+  const mensagem = "Olá! " + coroa + brilho + " Vi o convite digital e gostaria de saber mais!";
 
   const urlWhatsapp = "https://api.whatsapp.com/send?phone=" + telefone + "&text=" + encodeURIComponent(mensagem);
   window.open(urlWhatsapp, '_blank');
